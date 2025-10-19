@@ -1,0 +1,2 @@
+# rk3308_audio
+关于调用ffmpeg的API函数来时先音频采集
